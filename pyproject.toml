@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "ecmwf-open-data-pipeline"
+version = "0.1.0"
+description = "Two-stage local pipeline: download ECMWF IFS Open Data GRIB and ingest to processed NetCDF (or Zarr)."
+authors = []
+readme = "README.md"
+packages = [{ include = "tools", from = "." }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+xarray = "^2024.1"
+cfgrib = "^0.9.10"
+netCDF4 = "^1.6"
+ecmwf-opendata = "^0.3"
+zarr = "^2.18"
+scipy = "^1.11"
+pyproj = "^3.6"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+black = "^24.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
